@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "LernSax Wiki Export",
+  "version": "1.0",
+  "description": "Fügt im LernSax-Wiki einen Button hinzu, der alle Wiki-Seiten als eine HTML-Datei herunterlädt.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.lernsax.de/wws/*", "https://lernsax.de/wws/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": { "id": "lernsax-wiki-export@claude.local", "strict_min_version": "109.0" }
+  }
+}
